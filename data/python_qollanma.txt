@@ -1,0 +1,19 @@
+O'zgaruvchi — qiymat saqlanadigan nomli joy. Masalan, yosh = 18 yozilsa, yosh o'zgaruvchisida 18 soni saqlanadi. Nom harf bilan boshlanadi, bo'sh joysiz yoziladi.
+
+Ro'yxat — bir nechta qiymatni tartib bilan saqlaydi: sonlar = [3, 5, 7]. Elementga tartib raqami bilan murojaat qilinadi, birinchi element raqami 0. Yangi element append bilan qo'shiladi.
+
+Lug'at kalit va qiymat juftliklarini saqlaydi: talaba = {"ism": "Ali", "ball": 85}. Qiymatni kalit orqali olamiz: talaba["ball"]. Kalit yo'q bo'lsa KeyError chiqadi.
+
+Shart operatori if dastur qaysi yo'ldan borishini hal qiladi. Shart to'g'ri bo'lsa if bloki, aks holda else bloki bajariladi. Bir nechta shart uchun elif ishlatiladi.
+
+For sikli ro'yxat yoki range dagi har bir element uchun bir xil amalni takrorlaydi. Masalan, for i in range(5) sikli besh marta aylanadi.
+
+While sikli shart to'g'ri bo'lib turguncha takrorlanadi. Shart hech qachon yolg'on bo'lmasa, sikl cheksiz aylanadi, shuning uchun shart o'zgarib borishi kerak.
+
+Funksiya — nomi bor kod bo'lagi. U def bilan yaratiladi va nomi va qavslar bilan chaqiriladi. Funksiyaga ma'lumot parametrlar orqali beriladi.
+
+return funksiya natijasini chaqirilgan joyga qaytaradi. return bo'lmasa funksiya None qaytaradi. print esa natijani faqat ekranga chiqaradi.
+
+Xatolarni ushlash uchun try va except ishlatiladi. Xato try blokida chiqsa, dastur to'xtamaydi, except bloki bajariladi.
+
+Faylni o'qish uchun open funksiyasi ishlatiladi: with open("fayl.txt") as f, keyin f.read(). with bloki tugagach fayl o'zi yopiladi.

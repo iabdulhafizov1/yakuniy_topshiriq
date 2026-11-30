@@ -1,0 +1,13 @@
+savol,javob
+NameError xatosi nima?,O'zgaruvchi yoki funksiya hali yaratilmagan yoki nomi xato yozilgan. Nomini tekshiring va uni yaratgan katakchani ishga tushiring.
+IndentationError qanday tuzatiladi?,Qatorlar boshidagi bo'sh joylar noto'g'ri. Blok ichidagi qatorlarni bir xil — 4 ta bo'sh joy bilan suring.
+SyntaxError chiqdi nima qilay?,"Yozuv qoidasi buzilgan: qavs, qo'shtirnoq yoki ikki nuqta yetishmayotgan bo'lishi mumkin. Xato ko'rsatilgan qatorni tekshiring."
+TypeError nima degani?,"Amal noto'g'ri turdagi qiymatga qo'llangan, masalan satr va sonni qo'shish. Turlarni int() yoki str() bilan moslang."
+ZeroDivisionError qachon chiqadi?,Son nolga bo'linganda. Bo'lishdan oldin bo'luvchi noldan farqli ekanini tekshiring.
+IndexError list index out of range nima?,Ro'yxatda bunday tartib raqamli element yo'q. Uzunligini len() bilan tekshiring: oxirgi indeks — len - 1.
+KeyError lug'atda nega chiqadi?,Lug'atda bunday kalit yo'q. Kalit borligini in bilan tekshiring yoki get() usulidan foydalaning.
+ModuleNotFoundError nima?,Kutubxona o'rnatilmagan yoki nomi xato yozilgan. Nomini tekshiring yoki pip install bilan o'rnating.
+ValueError int() da nega chiqadi?,"Satrni songa aylantirib bo'lmadi, masalan int(""salom""). Satrda faqat raqamlar borligini tekshiring."
+AttributeError nima?,Obyektda bunday usul yoki xususiyat yo'q. Nomini va obyekt turini tekshiring.
+FileNotFoundError fayl topilmadi nima qilay?,"Fayl yo'li yoki nomi noto'g'ri. Fayl daftar bilan bir papkadami, nomi to'g'rimi — tekshiring."
+Cheksiz sikl qanday to'xtatiladi?,"Kernel menyusidan Interrupt ni tanlang yoki Esc, keyin I tugmasini ikki marta bosing. Sikl shartini tekshiring."
